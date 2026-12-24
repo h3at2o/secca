@@ -1,0 +1,57 @@
+# "Kumimoji" (The Japanese composite characters) will only work in "Katakana"
+# mode.
+#
+# They will be input as if they were "Youon" (a contracted sound) inputs,
+# but will ignore "Dakuon" (voiced consonants) and "Han-Dakuon" (semi-voiced
+# consonants).
+#
+# The character "㍿" will only be input as an alternative form of "株".
+
+<Multi_key> <braceright> <W> <underscore> <A>               : "㌔"
+<Multi_key> <bracketright> <w> <minus> <a>                  : ""
+<Multi_key> <braceright> <W> <underscore> <R>               : "㌖"
+<Multi_key> <bracketright> <w> <minus> <r>                  : ""
+<Multi_key> <braceright> <E> <underscore> <G>               : "㍑"
+<Multi_key> <bracketright> <e> <mpnus> <g>                  : ""
+<Multi_key> <braceright> <R> <underscore> <colon>           : "㍍"
+<Multi_key> <bracketright> <r> <mpnus> <semicolon>          : ""
+<Multi_key> <braceright> <A> <underscore> <D>               : "㌣"
+<Multi_key> <bracketright> <a> <mpnus> <d>                  : ""
+<Multi_key> <braceright> <A> <underscore> <G>               : "㌢"
+<Multi_key> <bracketright> <a> <mpnus> <g>                  : ""
+<Multi_key> <braceright> <S> <underscore> <E>               : "㍉"
+<Multi_key> <bracketright> <s> <minus> <e>                  : ""
+<Multi_key> <braceright> <S> <underscore> <C>               : "㍊"
+<Multi_key> <bracketright> <s> <minus> <c>                  : ""
+<Multi_key> <braceright> <D> <underscore> <less>            : "㌧"
+<Multi_key> <bracketright> <d> <minus> <comma>              : ""
+<Multi_key> <braceright> <F> <underscore> <A>               : "㌍"
+<Multi_key> <bracketright> <f> <minus> <a>                  : ""
+<Multi_key> <braceright> <F> <underscore> <less>            : "㍇"
+<Multi_key> <bracketright> <f> <minus> <comma>              : ""
+<Multi_key> <braceright> <Z> <underscore> <colon>           : "㍂"
+<Multi_key> <bracketright> <z> <minus> <semicolon>          : ""
+<Multi_key> <braceright> <C> <underscore> <K>               : "㌪"
+<Multi_key> <bracketright> <c> <minus> <k>                  : ""
+<Multi_key> <braceright> <C> <underscore> <colon>           : "㌫"
+<Multi_key> <bracketright> <c> <minus> <semicolon>          : ""
+<Multi_key> <braceright> <P> <underscore> <I>               : "㌹"
+<Multi_key> <bracketright> <p> <minus> <i>                  : ""
+<Multi_key> <braceright> <P> <underscore> <H>               : "㌶"
+<Multi_key> <bracketright> <p> <minus> <h>                  : ""
+<Multi_key> <braceright> <H> <underscore> <colon>           : "㍎"
+<Multi_key> <bracketright> <h> <minus> <semicolon>          : ""
+<Multi_key> <braceright> <K> <underscore> <G>               : "㌅"
+<Multi_key> <braceright> <greater> <underscore> <G>         : "㍗"
+<Multi_key> <braceright> <braceright> <W> <plus> <H>        : "㌕"
+<Multi_key> <braceright> <braceright> <D> <plus> <I>        : "㌦"
+<Multi_key> <braceright> <braceright> <X> <plus> <I>        : "㌱"
+<Multi_key> <braceright> <braceright> <V> <plus> <colon>    : "㌞"
+<Multi_key> <braceright> <braceright> <P> <plus> <R>        : "㌻"
+<Multi_key> <braceright> <braceright> <H> <plus> <greater>  : "㌘"
+<Multi_key> <braceright> <braceright> <J> <plus> <C>        : "㌀"
+<Multi_key> <braceright> <braceright> <J> <plus> <colon>    : "㌃"
+<Multi_key> <braceright> <braceright> <colon> <plus> <K>    : "㌳"
+
+<Multi_key> <bracketleft> <r> <w> <bracketright> <m> <bracketright> <l> <minus> <q> : "㍿"
+
