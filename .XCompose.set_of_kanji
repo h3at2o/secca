@@ -4574,6 +4574,7 @@
 <Multi_key> <bracketleft> <x> <c> <bracketright> <slash> <bracketright> <n> <minus> <r> : "固体"
 <Multi_key> <bracketleft> <x> <c> <bracketright> <slash> <bracketright> <n> <minus> <d> : "固太"
 <Multi_key> <bracketleft> <x> <c> <bracketright> <slash> <bracketright> <n> <minus> <x> : "固着"
+<Multi_key> <bracketleft> <x> <c> <bracketright> <slash> <bracketright> <n> <minus> <e> : "固有"
 <Multi_key> <bracketleft> <x> <c> <bracketright> <slash> <braceright> <N> <underscore> <D> : "固化"
 <Multi_key> <bracketleft> <x> <c> <bracketright> <slash> <braceright> <N> <underscore> <R> : "固唾"
 <Multi_key> <bracketleft> <x> <c> <bracketright> <slash> <bracketright> <n> <minus> <v> : "固辞"
