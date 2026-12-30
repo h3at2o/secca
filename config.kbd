@@ -41,6 +41,7 @@
     roma-n   (tap-next-release n (layer-toggle roma-n))
     roma-m   (tap-next-release m (layer-toggle roma-m))
     roma-'   (tap-next-release ' (layer-toggle roma-'))
+    roma-,   (tap-next-release , (layer-toggle roma-'))
     SpcSym   (tap-next spc (layer-toggle symbols))
 
     roma-8   (tap-next 8 (layer-toggle roma-8))
@@ -57,7 +58,7 @@
     roma-*   (tap-next * (layer-toggle roma-*))
     roma-^   (tap-next ^ (layer-toggle roma-^))
 
-    Hankaku  (tap-next #(lsft P7 (layer-switch roma)) #(lsft P7 (layer-toggle roma)))
+    Hankaku  (tap-next #(lsft P7 (layer-switch roma)) (around lsft (layer-toggle roma)))
     SftCtl   (tap-next rsft (around rctl (layer-toggle roma)))
     SpcSft   (tap-next spc lsft)
     SpcZSft  (tap-next @spc lsft)
@@ -67,6 +68,7 @@
     zenr-f   (tap-next-release #(ralt ' f XX) lsft)
     zenr-j   (tap-next-release #(ralt ' j XX) lsft)
     roma     (layer-switch roma)
+    qwerty   (layer-switch qwerty)
     7up      #(up up up up up up up)
     7down    #(down down down down down down down)
     7left    #(left left left left left left left)
@@ -1526,10 +1528,18 @@
 
 (deflayer roma
               1        2        3        4        5        6        7        8        9        0
-    @Zenkaku  q        w        e        r        left     XX       right    bspc     u        o        p	    lalt
+    @Zenkaku  q        w        e        r        left     print    right    bspc     u        o        p	     XX
     @Katakana @roma-a  @roma-s  @roma-d  @roma-f  g        XX       h        @roma-j  @roma-t  @roma-l  @roma-i  @Hiragana
-    lsft      z        x        c        @roma-v  @roma-b  XX       @roma-n  @roma-m  @roma-'  k        y
-    print                                                  @SpcSym                   _
+    XX        z        x        c        @roma-v  @roma-b  XX       @roma-n  @roma-m  @roma-'  k        y
+    @qwerty                                                @SpcSym                    _
+)
+
+(deflayer qwerty
+              1        2        3        4        5        6        7        8        9        0
+    tab       q        w        e        r        t        print    y        u        i        o        p        _
+    caps      a        s        d        f        g        XX       h        j        k        l        ;        '
+    @Hankaku  z        x        c        v        b        XX       n        m        @roma-,  .        /
+    XX                                                     @SpcSft                    XX
 )
 
 (deflayer roma-v
@@ -1686,7 +1696,7 @@
 
 (deflayer zenkaku_roma
                XX       XX       XX       XX       XX       XX       XX       XX       XX       XX
-     XX        @'q      @'w      @'e      @'r      left     XX       right    bspc     @'u      @'o      @'p      XX
+     XX        @'q      @'w      @'e      @'r      left     print    right    bspc     @'u      @'o      @'p      XX
      @Katakana @'a      @'s      @'d      @zenr-f  @'g      XX       @'h      @zenr-j  @'t      @'l      @'i      @Hiragana
      @Hankaku  @'z      @'x      @'c      @'v      @'b      XX       @'n      @'m      @''      @'k      @'y
      XX                                                     @SpcZsym                   _
@@ -1694,7 +1704,7 @@
 
 (deflayer kana
                XX       XX       XX       XX       XX       XX       XX       XX       XX       XX
-     @Zenkaku  @kana-q  @kana-w  @kana-e  @kana-r  @kana-t  XX       @kana-y  @kana-u  @kana-i  @kana-o  @kana-p  lalt
+     @Zenkaku  @kana-q  @kana-w  @kana-e  @kana-r  @kana-t  print    @kana-y  @kana-u  @kana-i  @kana-o  @kana-p  lalt
      @Katakana @kana-a  @kana-s  @kana-d  @kana-f  @kana-g  XX       @kana-h  @kana-j  @kana-k  @kana-l  @kana-;  @SftCtl
      @Hankaku  @kana-z  @kana-x  @kana-c  @kana-v  @kana-b  XX       @kana-n  @kana-m  @kana-,  @kana-.  @kana-/
      XX                                                     @SpcUra                    XX
